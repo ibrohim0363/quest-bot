@@ -13,77 +13,27 @@ TOKEN = os.environ.get("BOT_TOKEN", "8724742403:AAEY8II2vGhgN43ctHasYu144hhxXKZ0
 ADMIN_USERNAME = "ibrohim_davronbekovich"
 
 TASKS = [
-    {
-        "num": 1,
-        "emoji": "🎨",
-        "title": "Искусство в классе",
-        "text": (
-            "🎨 *Задание 1 — Искусство в классе*\n\n"
-            "Найдите в классе учителя, который сможет подсказать вам, "
-            "где находятся интересные факты о школе.\n\n"
-            "📸 Сфотографируйтесь с этим учителем и отправьте фото сюда!"
-        ),
-    },
-    {
-        "num": 2,
-        "emoji": "🌸",
-        "title": "Цветы на дворе",
-        "text": (
-            "🌸 *Задание 2 — Цветы на дворе*\n\n"
-            "Найдите самый яркий цветок на дворе и сделайте с ним групповое фото.\n\n"
-            "📸 Отправьте групповое фото с цветком сюда!"
-        ),
-    },
-    {
-        "num": 3,
-        "emoji": "🎈",
-        "title": "Воздушные шары",
-        "text": (
-            "🎈 *Задание 3 — Воздушные шары*\n\n"
-            "Сфотографируйтесь с воздушным шаром или чем-то круглым.\n\n"
-            "📸 Отправьте фото с круглым предметом сюда!"
-        ),
-    },
-    {
-        "num": 4,
-        "emoji": "👣",
-        "title": "Сосчитай шаги",
-        "text": (
-            "👣 *Задание 4 — Сосчитай шаги*\n\n"
-            "Пройдите от входа в школу до лестницы и посчитайте шаги.\n\n"
-            "📸 Сфотографируйтесь у лестницы и напишите, сколько шагов насчитали!"
-        ),
-    },
-    {
-        "num": 5,
-        "emoji": "✂️",
-        "title": "Детское творчество",
-        "text": (
-            "✂️ *Задание 5 — Детское творчество*\n\n"
-            "Создайте из подручных материалов маленькое искусство — оригами или рисунок.\n\n"
-            "📸 Сфотографируйте своё творение и отправьте сюда!"
-        ),
-    },
-    {
-        "num": 6,
-        "emoji": "✍️",
-        "title": "Письмо-подсказка",
-        "text": (
-            "✍️ *Задание 6 — Письмо-подсказка*\n\n"
-            "Найдите самого креативного учителя и попросите его написать вам короткое стихотворение.\n\n"
-            "📸 Сфотографируйте стихотворение и отправьте сюда!"
-        ),
-    },
-    {
-        "num": 7,
-        "emoji": "🔍",
-        "title": "Секретный знак",
-        "text": (
-            "🔍 *Задание 7 — Секретный знак*\n\n"
-            "Найдите на стенах школы любой знак (знак безопасности, указатель) и сфотографируйте его.\n\n"
-            "📸 Отправьте фото знака сюда — это последнее задание!"
-        ),
-    },
+    # Уровень 1
+    {"num":1,  "level":"Уровень 1 — Фото",    "emoji":"🎨", "title":"Искусство в классе",     "text":"🎨 *Задание 1 — Искусство в классе*\n\nНайдите в классе учителя, который сможет подсказать вам, где находятся интересные факты о школе.\n\n📸 Сфотографируйтесь с этим учителем и отправьте фото сюда!"},
+    {"num":2,  "level":"Уровень 1 — Фото",    "emoji":"🌸", "title":"Цветы на дворе",          "text":"🌸 *Задание 2 — Цветы на дворе*\n\nНайдите самый яркий цветок на дворе и сделайте с ним групповое фото.\n\n📸 Отправьте фото сюда!"},
+    {"num":3,  "level":"Уровень 1 — Фото",    "emoji":"🎈", "title":"Воздушные шары",          "text":"🎈 *Задание 3 — Воздушные шары*\n\nСфотографируйтесь с воздушным шаром или чем-то круглым.\n\n📸 Отправьте фото сюда!"},
+    {"num":4,  "level":"Уровень 1 — Фото",    "emoji":"👣", "title":"Сосчитай шаги",           "text":"👣 *Задание 4 — Сосчитай шаги*\n\nПройдите от входа в школу до лестницы и посчитайте шаги.\n\n📸 Сфотографируйтесь у лестницы и напишите количество шагов!"},
+    {"num":5,  "level":"Уровень 1 — Фото",    "emoji":"✂️", "title":"Детское творчество",      "text":"✂️ *Задание 5 — Детское творчество*\n\nСоздайте из подручных материалов маленькое искусство — оригами или рисунок.\n\n📸 Сфотографируйте творение и отправьте сюда!"},
+    {"num":6,  "level":"Уровень 1 — Фото",    "emoji":"✍️", "title":"Письмо-подсказка",        "text":"✍️ *Задание 6 — Письмо-подсказка*\n\nНайдите самого креативного учителя и попросите его написать вам короткое стихотворение.\n\n📸 Сфотографируйте стихотворение и отправьте сюда!"},
+    {"num":7,  "level":"Уровень 1 — Фото",    "emoji":"🔍", "title":"Секретный знак",          "text":"🔍 *Задание 7 — Секретный знак*\n\nНайдите на стенах школы любой знак (знак безопасности, указатель) и сфотографируйте его.\n\n📸 Отправьте фото сюда!"},
+    # Уровень 2
+    {"num":8,  "level":"Уровень 2 — Ролики",  "emoji":"🎤", "title":"Командная викторина",     "text":"🎤 *Задание 8 — Командная викторина*\n\nПридумайте с друзьями три вопроса о школе и запишите их на видео.\n\n🎥 Отправьте видео или фото с вопросами сюда!"},
+    {"num":9,  "level":"Уровень 2 — Ролики",  "emoji":"⚽", "title":"Спорт в действии",       "text":"⚽ *Задание 9 — Спорт в действии*\n\nСоздайте мини-выступление по какому-либо виду спорта (футбол, волейбол).\n\n🎥 Запишите видео или сделайте фото и отправьте сюда!"},
+    {"num":10, "level":"Уровень 2 — Ролики",  "emoji":"🤸", "title":"Необычная поза",          "text":"🤸 *Задание 10 — Необычная поза*\n\nКаждому участнику нужно придумать свою уникальную позу для фото на фоне школы.\n\n📸 Отправьте общее фото всех поз сюда!"},
+    {"num":11, "level":"Уровень 2 — Ролики",  "emoji":"🧩", "title":"Загадочная игра",         "text":"🧩 *Задание 11 — Загадочная игра*\n\nНапишите загадку о каком-либо предмете в школе.\n\n📸 Сфотографируйте загадку и отправьте сюда!"},
+    {"num":12, "level":"Уровень 2 — Ролики",  "emoji":"🏫", "title":"Променад по этажам",      "text":"🏫 *Задание 12 — Променад по этажам*\n\nИсследуйте все 5 этажей и найдите интересный факт о каждом.\n\n📸 Сфотографируйте факты (записанные на бумаге) и отправьте сюда!"},
+    {"num":13, "level":"Уровень 2 — Ролики",  "emoji":"📚", "title":"Чтение вслух",            "text":"📚 *Задание 13 — Чтение вслух*\n\nНайдите книгу в библиотеке и прочитайте отрывок вслух.\n\n🎥 Запишите видео или сфотографируйтесь с книгой и отправьте сюда!"},
+    # Уровень 3
+    {"num":14, "level":"Уровень 3 — Сложные", "emoji":"🗺️", "title":"Карта сокровищ",         "text":"🗺️ *Задание 14 — Карта сокровищ*\n\nСоздайте карту, на которой отметите самые интересные места в школе.\n\n📸 Сфотографируйте карту и отправьте сюда!"},
+    {"num":15, "level":"Уровень 3 — Сложные", "emoji":"🪪", "title":"Визитка команды",         "text":"🪪 *Задание 15 — Визитка команды*\n\nСделайте креативную визитку своей команды с её названием и участниками.\n\n📸 Сфотографируйте визитку и отправьте сюда!"},
+    {"num":16, "level":"Уровень 3 — Сложные", "emoji":"♻️", "title":"Экологическая миссия",   "text":"♻️ *Задание 16 — Экологическая миссия*\n\nСоберите мусор на территории двора и зафиксируйте его количество на фото.\n\n📸 Отправьте фото сюда!"},
+    {"num":17, "level":"Уровень 3 — Сложные", "emoji":"🎭", "title":"Творческое задание",      "text":"🎭 *Задание 17 — Творческое задание*\n\nСоставьте короткую сценку о жизни в школе и покажите её всем участникам квеста.\n\n🎥 Запишите видео сценки и отправьте сюда!"},
+    {"num":18, "level":"Уровень 3 — Сложные", "emoji":"🏆", "title":"Финишный аккорд",        "text":"🏆 *Задание 18 — Финишный аккорд*\n\nСоздайте коллективную фотографию всей команды на фоне школы!\n\n📸 Отправьте финальное фото — это последнее задание!"},
 ]
 
 WAITING_TEAM = 1
@@ -91,11 +41,9 @@ WAITING_PHOTO = 2
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    """Called when user scans QR: t.me/quest_ihl_bot?start=task1 (1-indexed)"""
     user = update.effective_user
-    args = context.args  # e.g. ["task3"]
+    args = context.args
 
-    # Parse which task was scanned
     task_index = None
     if args and args[0].startswith("task"):
         try:
@@ -106,31 +54,29 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
             task_index = None
 
     context.user_data["name"] = user.first_name or "Участник"
-    context.user_data["pending_task"] = task_index  # save which task to show after team entry
+    context.user_data["pending_task"] = task_index
 
-    # If team already set, go straight to task
     if "team" in context.user_data:
         if task_index is not None:
             context.user_data["step"] = task_index
             await send_task(update, context, task_index)
-            return WAITING_PHOTO
         else:
-            await send_task(update, context, context.user_data.get("step", 0))
-            return WAITING_PHOTO
+            await update.message.reply_text("🔍 Найдите QR-код задания и сканируйте его!")
+        return WAITING_PHOTO
 
-    # Ask for team name first
     if task_index is not None:
         task = TASKS[task_index]
         intro = (
             f"👋 Привет, *{user.first_name}*! Добро пожаловать в школьный квест!\n\n"
-            f"Ты нашёл карточку: {task['emoji']} *{task['title']}*\n\n"
+            f"Ты нашёл карточку: {task['emoji']} *{task['title']}*\n"
+            f"_{task['level']}_\n\n"
             "Сначала напиши название своей команды 👇"
         )
     else:
         intro = (
             f"👋 Привет, *{user.first_name}*! Добро пожаловать в школьный квест!\n\n"
             "🏫 Найдите QR-коды по всей школе и выполняйте задания!\n\n"
-            "Сначала напиши название своей команды 👇"
+            "Напиши название своей команды 👇"
         )
 
     await update.message.reply_text(intro, parse_mode="Markdown")
@@ -142,20 +88,17 @@ async def handle_team(update: Update, context: ContextTypes.DEFAULT_TYPE):
     context.user_data["team"] = team
     context.user_data["completed"] = []
 
-    task_index = context.user_data.get("pending_task")
-
     await update.message.reply_text(
         f"✅ Команда *{team}* зарегистрирована! Удачи! 🚀",
         parse_mode="Markdown"
     )
 
+    task_index = context.user_data.get("pending_task")
     if task_index is not None:
         context.user_data["step"] = task_index
         await send_task(update, context, task_index)
     else:
-        await update.message.reply_text(
-            "Найдите первый QR-код и сканируйте его! 🔍"
-        )
+        await update.message.reply_text("🔍 Найдите первый QR-код и сканируйте его!")
 
     return WAITING_PHOTO
 
@@ -163,7 +106,8 @@ async def handle_team(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def send_task(update: Update, context: ContextTypes.DEFAULT_TYPE, index: int):
     task = TASKS[index]
     context.user_data["step"] = index
-    await update.message.reply_text(task["text"], parse_mode="Markdown")
+    header = f"_{task['level']}_\n\n"
+    await update.message.reply_text(header + task["text"], parse_mode="Markdown")
 
 
 async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -173,25 +117,21 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user = update.effective_user
 
     if step is None:
-        await update.message.reply_text(
-            "Сначала найди QR-код задания и сканируй его! 🔍"
-        )
+        await update.message.reply_text("🔍 Сначала найди QR-код задания и сканируй его!")
         return WAITING_PHOTO
 
     task = TASKS[step]
-
-    # Track completed tasks
     completed = context.user_data.get("completed", [])
     if step not in completed:
         completed.append(step)
     context.user_data["completed"] = completed
 
-    # Forward photo to admin
     caption = (
+        f"{task['level']}\n"
         f"📸 Задание {task['num']}: {task['emoji']} {task['title']}\n"
         f"👤 {name} (@{user.username or 'без username'})\n"
         f"👥 Команда: {team}\n"
-        f"✅ Выполнено заданий: {len(completed)}/7"
+        f"✅ Выполнено: {len(completed)}/18"
     )
 
     try:
@@ -202,13 +142,13 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
             caption=caption
         )
     except Exception as e:
-        logger.warning(f"Could not forward to admin: {e}")
+        logger.warning(f"Admin forward error: {e}")
 
     if len(completed) >= len(TASKS):
         await update.message.reply_text(
             "🎉 *ПОЗДРАВЛЯЕМ!*\n\n"
             f"Команда *{team}* прошла весь квест!\n\n"
-            "✅ Все 7 заданий выполнены!\n"
+            "✅ Все 18 заданий выполнены!\n"
             "Покажите организаторам этот экран — вы победители! 🏆",
             parse_mode="Markdown"
         )
@@ -216,8 +156,7 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
         remaining = len(TASKS) - len(completed)
         await update.message.reply_text(
             f"✅ *Задание {task['num']} выполнено!* {task['emoji']}\n\n"
-            f"Выполнено: {len(completed)}/7\n"
-            f"Осталось найти QR-кодов: {remaining}\n\n"
+            f"Выполнено: {len(completed)}/18 • Осталось: {remaining}\n\n"
             "🔍 Ищите следующий QR-код по школе!",
             parse_mode="Markdown"
         )
@@ -225,41 +164,37 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     return WAITING_PHOTO
 
 
-async def handle_text_in_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    """Handle text when waiting for photo — might be step count for task 4"""
+async def handle_text_waiting(update: Update, context: ContextTypes.DEFAULT_TYPE):
     step = context.user_data.get("step")
-    if step == 3:  # Task 4 — count steps
-        text = update.message.text
+    # Task 4 (index 3) accepts text answer for step count
+    if step == 3:
         team = context.user_data.get("team", "Неизвестная команда")
         name = context.user_data.get("name", "Участник")
         user = update.effective_user
-
         completed = context.user_data.get("completed", [])
         if step not in completed:
             completed.append(step)
         context.user_data["completed"] = completed
-
-        await context.bot.send_message(
-            chat_id=f"@{ADMIN_USERNAME}",
-            text=(
-                f"👣 Задание 4: Сосчитай шаги\n"
-                f"👤 {name} (@{user.username or 'без username'})\n"
-                f"👥 Команда: {team}\n"
-                f"📝 Ответ: {text}\n"
-                f"✅ Выполнено: {len(completed)}/7"
+        try:
+            await context.bot.send_message(
+                chat_id=f"@{ADMIN_USERNAME}",
+                text=(
+                    f"Уровень 1 — Фото\n"
+                    f"👣 Задание 4: Сосчитай шаги\n"
+                    f"👤 {name} (@{user.username or 'без username'})\n"
+                    f"👥 Команда: {team}\n"
+                    f"📝 Ответ: {update.message.text}\n"
+                    f"✅ Выполнено: {len(completed)}/18"
+                )
             )
-        )
-
-        remaining = len(TASKS) - len(completed)
+        except Exception as e:
+            logger.warning(f"Admin text forward error: {e}")
         await update.message.reply_text(
-            f"✅ *Задание 4 выполнено!* 👣\n\n"
-            f"Выполнено: {len(completed)}/7\n"
-            f"🔍 Ищите следующий QR-код по школе!",
+            f"✅ *Задание 4 выполнено!* 👣\n\nВыполнено: {len(completed)}/18\n\n🔍 Ищите следующий QR-код!",
             parse_mode="Markdown"
         )
     else:
-        await update.message.reply_text("📸 Отправь фото для выполнения задания!")
-
+        await update.message.reply_text("📸 Отправь фото или видео для выполнения задания!")
     return WAITING_PHOTO
 
 
@@ -267,21 +202,18 @@ async def status(update: Update, context: ContextTypes.DEFAULT_TYPE):
     team = context.user_data.get("team", "не указана")
     completed = context.user_data.get("completed", [])
     done_nums = sorted([TASKS[i]["num"] for i in completed])
-    all_nums = [t["num"] for t in TASKS]
-    remaining = [n for n in all_nums if n not in done_nums]
+    remaining = 18 - len(completed)
 
-    if len(completed) >= len(TASKS):
-        text = f"🏆 Команда *{team}* завершила весь квест! Все 7 заданий выполнены!"
+    if len(completed) >= 18:
+        text = f"🏆 Команда *{team}* завершила квест! Все 18 заданий выполнены!"
     else:
         done_str = ", ".join([f"#{n}" for n in done_nums]) or "нет"
-        left_str = ", ".join([f"#{n}" for n in remaining])
         text = (
             f"📊 Команда: *{team}*\n"
-            f"✅ Выполнено: {len(completed)}/7\n"
+            f"✅ Выполнено: {len(completed)}/18\n"
             f"✔️ Задания: {done_str}\n"
-            f"⏳ Осталось: {left_str}"
+            f"⏳ Осталось: {remaining}"
         )
-
     await update.message.reply_text(text, parse_mode="Markdown")
 
 
@@ -295,8 +227,8 @@ def main():
                 MessageHandler(filters.TEXT & ~filters.COMMAND, handle_team),
             ],
             WAITING_PHOTO: [
-                MessageHandler(filters.PHOTO, handle_photo),
-                MessageHandler(filters.TEXT & ~filters.COMMAND, handle_text_in_photo),
+                MessageHandler(filters.PHOTO | filters.VIDEO, handle_photo),
+                MessageHandler(filters.TEXT & ~filters.COMMAND, handle_text_waiting),
                 CommandHandler("status", status),
                 CommandHandler("start", start),
             ],
@@ -308,7 +240,7 @@ def main():
     app.add_handler(conv)
     app.add_handler(CommandHandler("status", status))
 
-    logger.info("Bot started! @quest_ihl_bot")
+    logger.info("Bot started! @quest_ihl_bot — 18 tasks")
     app.run_polling()
 
 
