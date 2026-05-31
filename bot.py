@@ -11,6 +11,7 @@ logger = logging.getLogger(__name__)
 
 TOKEN = os.environ.get("BOT_TOKEN", "8724742403:AAEY8II2vGhgN43ctHasYu144hhxXKZ066w")
 ADMIN_USERNAME = "ibrohim_davronbekovich"
+GROUP_ID = -5034394161
 
 TASKS = [
     # Уровень 1
@@ -137,7 +138,7 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     try:
         photo = update.message.photo[-1]
         await context.bot.send_photo(
-            chat_id=f"@{ADMIN_USERNAME}",
+            chat_id=GROUP_ID,
             photo=photo.file_id,
             caption=caption
         )
@@ -177,7 +178,7 @@ async def handle_text_waiting(update: Update, context: ContextTypes.DEFAULT_TYPE
         context.user_data["completed"] = completed
         try:
             await context.bot.send_message(
-                chat_id=f"@{ADMIN_USERNAME}",
+                chat_id=GROUP_ID,
                 text=(
                     f"Уровень 1 — Фото\n"
                     f"👣 Задание 4: Сосчитай шаги\n"
